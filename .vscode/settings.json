@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "/home/appuser/projects/Cortex/deepspeed_env/bin/python",
+  "python.terminal.activateEnvironment": true
+}

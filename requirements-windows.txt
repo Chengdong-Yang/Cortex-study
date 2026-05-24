@@ -1,0 +1,19 @@
+# Windows runtime dependencies.
+#
+# DeepSpeed is intentionally not listed here: upstream DeepSpeed does not provide
+# a normal Windows wheel and usually fails to build on native Windows. Use WSL2
+# or Linux for DeepSpeed-backed training.
+torch
+transformers
+sentencepiece
+protobuf
+modelscope
+pyarrow
+nvitop
+pandas
+scikit-learn
+project_llm_model==0.10.0
+project_llm_trainer==0.18.0
+plotly
+bottle
+paste

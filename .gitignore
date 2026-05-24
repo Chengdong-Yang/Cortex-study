@@ -1,0 +1,17 @@
+.venv/
+deepspeed_env/
+__pycache__/
+.cache/
+._____temp/
+*.log
+
+dpo.bin
+last_checkpoint.bin
+sft.bin
+ppo.bin
+ppo_policy.bin
+ckpt_dir/
+log/
+
+.msc
+.mv
